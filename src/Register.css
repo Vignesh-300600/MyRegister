@@ -1,0 +1,71 @@
+/* Card polish */
+.register-card {
+  max-width: 420px;
+  margin: auto;
+  padding: 24px;
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Inputs */
+.form-control {
+  border-radius: 10px;
+  padding: 10px 14px;
+}
+
+/* NapID wrapper – NO gray box */
+.napid-wrapper {
+  margin-top: 50px;   /* from Confirm Password */
+  margin-bottom: 5px;
+}
+
+/* Hint text */
+.napid-hint {
+  font-size: 13px;
+  text-align: center;
+  color: #6c757d;
+  margin-top: 8px;
+}
+
+/* Success animation */
+.napid-success {
+  margin-top: 10px;
+  text-align: center;
+  color: #198754;
+  font-weight: 600;
+  animation: fadeInUp 0.4s ease-in-out;
+}
+
+.napid-success .tick {
+  display: inline-block;
+  margin-right: 6px;
+  animation: pop 0.3s ease-in-out;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pop {
+  0% {
+    transform: scale(0.5);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Button polish */
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
